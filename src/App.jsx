@@ -7,6 +7,7 @@ function App() {
 
   return (
     <>
+    <h1>Welcome To The conflict</h1>
      
     </>
   )
