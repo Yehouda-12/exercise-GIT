@@ -9,7 +9,7 @@ function App() {
     <>
     <h1>hellooooo</h1>
     <h1>Welcome To The conflict</h1>
-    <p>second conflict </p>
+    <p>second conflict</p>
      
     </>
   )
